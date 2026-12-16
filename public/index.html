@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="ZetsuXlinee">
+  <meta name="description" content="Cloud Free - agregator VPS gratis dan domain gratis">
+  <title>Cloud Free - VPS & Domain Gratis</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">☁️ Cloud Free</div>
+    <p class="tagline">Agregator VPS gratis dan domain gratis dalam satu tempat</p>
+  </header>
+
+  <nav class="tabs" aria-label="Kategori">
+    <button class="tab active" data-tab="vps">VPS Gratis</button>
+    <button class="tab" data-tab="domains">Domain Gratis</button>
+  </nav>
+
+  <main>
+    <section id="tab-vps" class="tab-panel active">
+      <div id="vps-grid" class="grid"></div>
+    </section>
+
+    <section id="tab-domains" class="tab-panel">
+      <div id="domain-grid" class="grid"></div>
+    </section>
+
+    <section class="claims">
+      <h2>Riwayat klaim terakhir</h2>
+      <ul id="claims-list" class="claims-list">
+        <li class="empty">Memuat…</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© Cloud Free — ZetsuXlinee</p>
+  </footer>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button id="modal-close" class="icon-btn" aria-label="Tutup">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
